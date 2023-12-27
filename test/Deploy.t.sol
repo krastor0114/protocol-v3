@@ -3,16 +3,16 @@ pragma solidity 0.8.21;
 
 import {InvestmentManager} from "src/InvestmentManager.sol";
 import {Gateway} from "src/gateway/Gateway.sol";
-import {MockCentrifugeChain} from "test/mock/MockCentrifugeChain.sol";
+import {MockCentrifugeChain} from "test/mocks/MockCentrifugeChain.sol";
 import {Escrow} from "src/Escrow.sol";
 import {PauseAdmin} from "src/admins/PauseAdmin.sol";
 import {DelayedAdmin} from "src/admins/DelayedAdmin.sol";
-import {MockRouter} from "test/mock/MockRouter.sol";
+import {MockRouter} from "test/mocks/MockRouter.sol";
 import {PoolManager, Pool, Tranche} from "src/PoolManager.sol";
 import {ERC20} from "src/token/ERC20.sol";
 import {TrancheToken} from "src/token/Tranche.sol";
-import {LiquidityPoolTest} from "test/LiquidityPool.t.sol";
-import {PermissionlessRouter} from "test/mock/PermissionlessRouter.sol";
+import {LiquidityPoolTest} from "test/unit/LiquidityPool.t.sol";
+import {PermissionlessRouter} from "test/mocks/PermissionlessRouter.sol";
 import {Root} from "src/Root.sol";
 import {LiquidityPool} from "src/LiquidityPool.sol";
 
